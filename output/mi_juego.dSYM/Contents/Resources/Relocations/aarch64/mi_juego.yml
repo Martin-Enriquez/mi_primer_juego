@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/martin/Desktop/CTEORIA/mi_juego/output/mi_juego'
+relocations:     []
+...
